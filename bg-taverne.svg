@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Holzbretter-Wand -->
+    <pattern id="planks" width="180" height="1000" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="60" height="1000" fill="#4a2e1c"/>
+      <rect x="60" y="0" width="60" height="1000" fill="#3e2615"/>
+      <rect x="120" y="0" width="60" height="1000" fill="#452a18"/>
+      <g stroke="#1c1008" stroke-width="3">
+        <line x1="60" y1="0" x2="60" y2="1000"/><line x1="120" y1="0" x2="120" y2="1000"/><line x1="180" y1="0" x2="180" y2="1000"/>
+      </g>
+      <g fill="none" stroke="#000" stroke-opacity=".16" stroke-width="1.5">
+        <path d="M18 0 C 24 200, 10 380, 20 560 S 14 860, 22 1000"/>
+        <path d="M40 0 C 34 250, 46 480, 38 700 S 44 900, 36 1000"/>
+        <path d="M82 0 C 90 160, 76 420, 86 620 S 80 880, 88 1000"/>
+        <path d="M104 0 C 98 300, 110 520, 100 760 S 106 920, 102 1000"/>
+        <path d="M140 0 C 148 220, 134 460, 144 640 S 138 860, 146 1000"/>
+        <path d="M164 0 C 158 260, 170 500, 160 720 S 166 940, 162 1000"/>
+      </g>
+      <ellipse cx="30" cy="420" rx="7" ry="12" fill="#2a170b" opacity=".6"/>
+      <ellipse cx="150" cy="780" rx="6" ry="10" fill="#2a170b" opacity=".6"/>
+      <ellipse cx="92" cy="190" rx="5" ry="9" fill="#2a170b" opacity=".5"/>
+      <g fill="#1a0e06"><circle cx="30" cy="80" r="3"/><circle cx="90" cy="80" r="3"/><circle cx="150" cy="80" r="3"/>
+        <circle cx="30" cy="660" r="3"/><circle cx="90" cy="660" r="3"/><circle cx="150" cy="660" r="3"/></g>
+    </pattern>
+
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#ffd58a" stop-opacity=".95"/>
+      <stop offset=".25" stop-color="#ffab4a" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ff8a2a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fireglow" cx=".5" cy=".7" r=".6">
+      <stop offset="0" stop-color="#ffb347" stop-opacity=".85"/>
+      <stop offset=".4" stop-color="#ff6a1a" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ff4500" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#fff2b0"/>
+      <stop offset=".35" stop-color="#ffb02e"/>
+      <stop offset=".8" stop-color="#e2461a"/>
+      <stop offset="1" stop-color="#9c1f0c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1109"/><stop offset=".5" stop-color="#2e1a0e"/><stop offset="1" stop-color="#170c05"/>
+    </linearGradient>
+    <linearGradient id="post" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a0e06"/><stop offset=".35" stop-color="#3a2212"/><stop offset="1" stop-color="#160b04"/>
+    </linearGradient>
+    <linearGradient id="barrel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a170b"/><stop offset=".45" stop-color="#6a4022"/><stop offset="1" stop-color="#22120a"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a3519"/><stop offset=".12" stop-color="#3a210f"/><stop offset="1" stop-color="#1b0e05"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx=".5" cy=".5" r=".75">
+      <stop offset=".45" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".8"/>
+    </radialGradient>
+    <linearGradient id="bottleG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f2a16"/><stop offset=".4" stop-color="#2f6a3a"/><stop offset="1" stop-color="#0c1f10"/>
+    </linearGradient>
+    <linearGradient id="bottleB" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a1205"/><stop offset=".4" stop-color="#8a4a1a"/><stop offset="1" stop-color="#1f0d04"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Wand -->
+  <rect width="1600" height="1000" fill="url(#planks)"/>
+  <rect y="640" width="1600" height="360" fill="#22130a" opacity=".55"/>
+  <rect y="630" width="1600" height="16" fill="#1c0f07"/>
+  <rect y="628" width="1600" height="3" fill="#6b4425" opacity=".6"/>
+
+  <!-- Deckenbalken und Pfosten -->
+  <rect width="1600" height="78" fill="url(#beam)"/>
+  <rect y="74" width="1600" height="6" fill="#0e0703"/>
+  <rect x="360" width="52" height="1000" fill="url(#post)"/>
+  <rect x="1188" width="52" height="1000" fill="url(#post)"/>
+  <polygon points="412,78 412,96 520,78" fill="#26150b"/>
+  <polygon points="360,78 360,96 252,78" fill="#26150b"/>
+  <polygon points="1240,78 1240,96 1348,78" fill="#26150b"/>
+  <polygon points="1188,78 1188,96 1080,78" fill="#26150b"/>
+  <path d="M412 80 L520 80 L412 190 Z" fill="#2a170c"/>
+  <path d="M360 80 L252 80 L360 190 Z" fill="#2a170c"/>
+  <path d="M1240 80 L1348 80 L1240 190 Z" fill="#2a170c"/>
+  <path d="M1188 80 L1080 80 L1188 190 Z" fill="#2a170c"/>
+
+  <!-- Wirtshausschild links -->
+  <g transform="translate(70 130)">
+    <line x1="40" y1="-52" x2="40" y2="0" stroke="#111" stroke-width="3"/>
+    <line x1="230" y1="-52" x2="230" y2="0" stroke="#111" stroke-width="3"/>
+    <rect x="0" y="0" width="270" height="110" rx="10" fill="#5c381c" stroke="#1e1007" stroke-width="5"/>
+    <rect x="10" y="10" width="250" height="90" rx="6" fill="none" stroke="#c9973b" stroke-width="2" opacity=".7"/>
+    <text x="135" y="47" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#e9cf8f">Zum Tanzenden</text>
+    <text x="135" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#e9cf8f">Würfel</text>
+  </g>
+
+  <!-- Regal mit Flaschen links -->
+  <g transform="translate(60 330)">
+    <rect x="0" y="120" width="290" height="14" fill="#2a170b"/>
+    <rect x="0" y="134" width="290" height="5" fill="#120904"/>
+    <path d="M20 134 L20 160 L40 134 Z" fill="#1d1008"/><path d="M270 134 L270 160 L250 134 Z" fill="#1d1008"/>
+    <g>
+      <path d="M30 120 V70 q0-14 12-18 V30 h10 v22 q12 4 12 18 V120 Z" fill="url(#bottleG)"/>
+      <path d="M80 120 V82 q0-12 10-16 V50 h9 v16 q10 4 10 16 V120 Z" fill="url(#bottleB)"/>
+      <rect x="122" y="70" width="44" height="50" rx="6" fill="#4a2b14"/>
+      <rect x="122" y="80" width="44" height="5" fill="#2a170a"/><rect x="122" y="105" width="44" height="5" fill="#2a170a"/>
+      <path d="M180 120 V64 q0-16 14-20 V22 h10 v22 q14 4 14 20 V120 Z" fill="url(#bottleG)"/>
+      <path d="M230 120 V90 q0-10 9-13 V60 h8 v17 q9 3 9 13 V120 Z" fill="url(#bottleB)"/>
+      <rect x="36" y="76" width="4" height="34" fill="#fff" opacity=".18"/>
+      <rect x="186" y="70" width="4" height="40" fill="#fff" opacity=".18"/>
+    </g>
+  </g>
+  <g transform="translate(60 520)">
+    <rect x="0" y="80" width="290" height="14" fill="#2a170b"/>
+    <rect x="0" y="94" width="290" height="5" fill="#120904"/>
+    <g fill="#6b4a2b" stroke="#2a170a" stroke-width="3">
+      <path d="M24 80 V36 h40 v44 Z"/><path d="M64 46 q18 0 18 14 q0 14 -18 14" fill="none"/>
+      <path d="M110 80 V30 h44 v50 Z"/><path d="M154 40 q20 0 20 16 q0 16 -20 16" fill="none"/>
+      <path d="M200 80 V40 h38 v40 Z"/><path d="M238 50 q16 0 16 12 q0 12 -16 12" fill="none"/>
+    </g>
+    <g fill="#f3e3c0" opacity=".9"><ellipse cx="44" cy="36" rx="20" ry="5"/><ellipse cx="132" cy="30" rx="22" ry="5"/><ellipse cx="219" cy="40" rx="19" ry="5"/></g>
+  </g>
+
+  <!-- Gekreuzte Schwerter mit Schild zwischen den Pfosten rechts -->
+  <g transform="translate(1385 210)">
+    <g stroke="#9aa3ad" stroke-width="10" stroke-linecap="round"><line x1="-90" y1="-70" x2="90" y2="110"/><line x1="90" y1="-70" x2="-90" y2="110"/></g>
+    <g stroke="#4a2b14" stroke-width="14" stroke-linecap="round"><line x1="-90" y1="-70" x2="-70" y2="-50"/><line x1="90" y1="-70" x2="70" y2="-50"/></g>
+    <g stroke="#c9973b" stroke-width="8" stroke-linecap="round"><line x1="-82" y1="-38" x2="-38" y2="-82"/><line x1="82" y1="-38" x2="38" y2="-82"/></g>
+    <path d="M-60 -20 H60 V40 Q60 100 0 125 Q-60 100 -60 40 Z" fill="#7a2330" stroke="#2a0e12" stroke-width="6"/>
+    <path d="M-60 -20 H60 V40 Q60 100 0 125 Q-60 100 -60 40 Z" fill="none" stroke="#c9973b" stroke-width="3" transform="scale(.82) translate(0 6)"/>
+    <text x="0" y="62" text-anchor="middle" font-size="56" font-family="Georgia, serif" fill="#e9cf8f">⚄</text>
+  </g>
+
+  <!-- Kamin rechts -->
+  <g transform="translate(1270 520)">
+    <rect x="-20" y="0" width="340" height="40" fill="#5a5048"/>
+    <rect x="-20" y="34" width="340" height="8" fill="#2a2420"/>
+    <g fill="#6b625a" stroke="#2c2622" stroke-width="3">
+      <rect x="0" y="42" width="70" height="44" rx="6"/><rect x="0" y="86" width="56" height="52" rx="6"/>
+      <rect x="0" y="138" width="70" height="50" rx="6"/><rect x="0" y="188" width="60" height="52" rx="6"/>
+      <rect x="0" y="240" width="70" height="60" rx="6"/><rect x="0" y="300" width="58" height="60" rx="6"/>
+      <rect x="230" y="42" width="70" height="44" rx="6"/><rect x="244" y="86" width="56" height="52" rx="6"/>
+      <rect x="230" y="138" width="70" height="50" rx="6"/><rect x="240" y="188" width="60" height="52" rx="6"/>
+      <rect x="230" y="240" width="70" height="60" rx="6"/><rect x="242" y="300" width="58" height="60" rx="6"/>
+      <rect x="70" y="42" width="80" height="40" rx="6"/><rect x="150" y="42" width="80" height="40" rx="6"/>
+    </g>
+    <path d="M60 480 V150 Q150 80 240 150 V480 Z" fill="#120a06"/>
+    <ellipse cx="150" cy="330" rx="180" ry="170" fill="url(#fireglow)"/>
+    <g fill="#2a170b"><rect x="80" y="400" width="140" height="22" rx="10" transform="rotate(-8 150 410)"/><rect x="85" y="404" width="135" height="22" rx="10" transform="rotate(10 150 414)"/></g>
+    <path d="M95 405 C 85 350, 120 330, 112 280 C 140 310, 135 340, 150 300 C 160 250, 145 230, 152 200 C 185 250, 200 300, 190 335 C 205 320, 210 300, 208 290 C 225 330, 220 380, 205 405 Z" fill="url(#flame)"/>
+    <path d="M120 405 C 115 370, 135 350, 140 320 C 150 345, 160 330, 165 310 C 180 345, 185 380, 178 405 Z" fill="#fff4c2" opacity=".85"/>
+  </g>
+  <circle cx="1420" cy="880" r="420" fill="url(#fireglow)" opacity=".55"/>
+
+  <!-- Fässer unten links -->
+  <g transform="translate(40 720)">
+    <path d="M0 40 Q-14 150 0 260 H150 Q164 150 150 40 Z" fill="url(#barrel)"/>
+    <ellipse cx="75" cy="40" rx="75" ry="16" fill="#3b2211"/><ellipse cx="75" cy="40" rx="64" ry="11" fill="#24130a"/>
+    <g fill="none" stroke="#1a1410" stroke-width="7"><path d="M-6 85 Q75 100 156 85"/><path d="M-8 215 Q75 232 158 215"/></g>
+    <path d="M170 90 Q158 180 170 270 H300 Q312 180 300 90 Z" fill="url(#barrel)"/>
+    <ellipse cx="235" cy="90" rx="65" ry="14" fill="#3b2211"/><ellipse cx="235" cy="90" rx="55" ry="10" fill="#24130a"/>
+    <g fill="none" stroke="#1a1410" stroke-width="6"><path d="M164 130 Q235 144 306 130"/><path d="M162 235 Q235 250 308 235"/></g>
+    <rect x="228" y="170" width="16" height="10" fill="#8b6a3a"/>
+  </g>
+
+  <!-- Hängende Laternen mit Licht -->
+  <g>
+    <circle cx="250" cy="300" r="260" fill="url(#glow)" opacity=".35"/>
+    <circle cx="520" cy="250" r="240" fill="url(#glow)" opacity=".5"/>
+    <circle cx="800" cy="190" r="320" fill="url(#glow)" opacity=".5"/>
+    <circle cx="1080" cy="300" r="240" fill="url(#glow)" opacity=".4"/>
+  </g>
+  <g stroke="#120a05" stroke-width="3">
+    <line x1="520" y1="78" x2="520" y2="210"/><line x1="800" y1="78" x2="800" y2="150"/><line x1="1080" y1="78" x2="1080" y2="262"/>
+  </g>
+  <g id="lantern">
+    <g transform="translate(520 210)">
+      <path d="M-16 0 H16 L22 10 H-22 Z" fill="#1a110a"/>
+      <rect x="-18" y="10" width="36" height="46" fill="#ffcf6a"/>
+      <rect x="-6" y="18" width="12" height="30" rx="6" fill="#fff6d0"/>
+      <g stroke="#1a110a" stroke-width="4"><line x1="-18" y1="10" x2="-18" y2="56"/><line x1="18" y1="10" x2="18" y2="56"/><line x1="0" y1="10" x2="0" y2="56"/></g>
+      <path d="M-22 56 H22 L16 66 H-16 Z" fill="#1a110a"/>
+    </g>
+  </g>
+  <use href="#lantern" transform="translate(280 -60)"/>
+  <use href="#lantern" transform="translate(560 52)"/>
+
+  <!-- Tisch im Vordergrund mit Krügen und Kerze -->
+  <path d="M0 905 Q800 880 1600 905 V1000 H0 Z" fill="url(#table)"/>
+  <path d="M0 905 Q800 880 1600 905" fill="none" stroke="#7a4b24" stroke-width="3" opacity=".7"/>
+  <g transform="translate(470 840)">
+    <rect x="0" y="0" width="56" height="66" rx="6" fill="#6b4a2b" stroke="#24140a" stroke-width="3"/>
+    <rect x="0" y="12" width="56" height="5" fill="#2a170a"/><rect x="0" y="48" width="56" height="5" fill="#2a170a"/>
+    <path d="M56 14 q24 0 24 20 q0 20 -24 20" fill="none" stroke="#24140a" stroke-width="7"/>
+    <ellipse cx="28" cy="0" rx="30" ry="8" fill="#f6e7c6"/>
+  </g>
+  <g transform="translate(1050 820)">
+    <rect x="0" y="10" width="22" height="76" rx="3" fill="#efe0bf"/>
+    <path d="M11 10 C 2 -6, 8 -20, 11 -30 C 15 -20, 20 -6, 11 10 Z" fill="url(#flame)"/>
+    <ellipse cx="11" cy="88" rx="30" ry="7" fill="#7a5a33"/>
+    <circle cx="11" cy="-4" r="70" fill="url(#glow)" opacity=".6"/>
+  </g>
+  <g transform="translate(700 870)">
+    <path d="M0 22 L18 0 L40 6 L46 30 L24 44 L4 38 Z" fill="#a02a35" stroke="#3a0d12" stroke-width="2"/>
+    <path d="M18 0 L24 20 L46 30 M24 20 L4 38" stroke="#3a0d12" stroke-width="2" fill="none"/>
+    <text x="20" y="34" font-size="12" font-family="Georgia, serif" fill="#f3e3c0">20</text>
+  </g>
+
+  <!-- Warmes Licht und Vignette -->
+  <rect width="1600" height="1000" fill="#ff8a2a" opacity=".06"/>
+  <rect width="1600" height="1000" fill="url(#vignette)"/>
+</svg>
