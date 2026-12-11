@@ -186,9 +186,9 @@ const QUESTIONS = [
   {
     id: 'length', icon: '⏳',
     s: { q: 'Wie lang soll die Kampagne werden?',
-      a: ['Eher kurz – ein paar Monate, dann sehen wir weiter',
-          'Mittel – grob ein Jahr',
-          'Lang – gern bis in hohe Stufen'] },
+      a: ['Eher kurz – etwa 10 bis 20 Sessions, dann sehen wir weiter',
+          'Mittel – etwa 20 bis 40 Sessions',
+          'Lang – 40 Sessions und mehr, gern bis in hohe Stufen'] },
     r: { q: 'Wann soll das Lied des Barden über euch enden?',
       a: ['Nach einem knackigen Kapitel – und dann ab ins nächste Abenteuer.',
           'Wenn die große Bedrohung besiegt ist.',
