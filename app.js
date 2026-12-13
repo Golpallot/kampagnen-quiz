@@ -487,8 +487,11 @@
     // Top 5
     top.forEach((r, i) => {
       const boxY = y;
+      // Platz für den Titel = Breite minus Rang, Prozentzahl und Abstand (Schriftbreite variiert je Gerät)
+      ctx.font = `700 48px ${serif}`;
+      const pctW = ctx.measureText(r.pct + '%').width;
       ctx.font = `700 38px ${serif}`;
-      const nameLines = wrapLines(ctx, r.c.name, inner - 220);
+      const nameLines = wrapLines(ctx, r.c.name, inner - 108 - 28 - pctW - 28);
       const boxH = 40 + nameLines.length * 46 + 40 + 30;
       if (!dry) {
         ctx.fillStyle = i === 0 ? '#f6eedb' : 'rgba(246,238,219,.92)';
